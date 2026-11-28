@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Частный преподаватель: математика 1–6 классы и компьютерная грамотность</title>
+  <meta name="description" content="Индивидуальные занятия: математика для школьников 1–6 классов и компьютерная грамотность с нуля. Записаться можно по телефону, в WhatsApp или по email.">
+  <meta name="theme-color" content="#3b5bfd">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Учиться легко, интересно и увлекательно!">
+  <meta property="og:description" content="Математика для школьников 1–6 классов и компьютерная грамотность для начинающих.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Тема применяется до отрисовки, чтобы не было «мигания» -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var theme = localStorage.getItem('theme');
+        if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        root.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@500;600;700;800&display=swap&subset=latin,latin-ext,cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Перейти к содержимому</a>
+
+  <!-- ===================== ШАПКА ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Главная">
+        <span class="logo-mark"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+        <span class="logo-text" data-i18n="brand">Учимся легко</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Главное меню" data-i18n-aria="nav.label">
+        <a class="nav-link" href="#home" data-i18n="nav.home">Главная</a>
+        <a class="nav-link" href="#about" data-i18n="nav.about">О преподавателе</a>
+        <a class="nav-link" href="#courses" data-i18n="nav.courses">Направления обучения</a>
+        <a class="nav-link" href="#why" data-i18n="nav.why">Преимущества</a>
+        <a class="nav-link" href="#contacts" data-i18n="nav.contacts">Контакты</a>
+        <a class="btn btn-warm btn-sm nav-cta" href="#enroll">
+          <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+          <span data-i18n="nav.enroll">Записаться на занятия</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Язык сайта" data-i18n-aria="lang.label">
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="true">
+            <svg class="flag" viewBox="0 0 30 20" aria-hidden="true">
+              <rect width="30" height="20" fill="#fff"/>
+              <rect y="6.67" width="30" height="6.67" fill="#1c4fb8"/>
+              <rect y="13.33" width="30" height="6.67" fill="#d52b1e"/>
+            </svg>
+            <span class="lang-full">Русский</span><span class="lang-short">RU</span>
+          </button>
+          <button type="button" class="lang-btn" data-lang="tm" aria-pressed="false">
+            <svg class="flag" viewBox="0 0 30 20" aria-hidden="true">
+              <rect width="30" height="20" fill="#00843d"/>
+              <rect x="3" width="5" height="20" fill="#d22630"/>
+              <g fill="#f4d03f">
+                <circle cx="5.5" cy="3.5" r="1.2"/><circle cx="5.5" cy="7.5" r="1.2"/><circle cx="5.5" cy="11.5" r="1.2"/><circle cx="5.5" cy="15.5" r="1.2"/>
+              </g>
+              <circle cx="14" cy="5.5" r="3" fill="#fff"/>
+              <circle cx="15.2" cy="4.8" r="2.6" fill="#00843d"/>
+              <g fill="#fff">
+                <circle cx="18.2" cy="3" r=".6"/><circle cx="19.8" cy="5" r=".6"/><circle cx="18.6" cy="7" r=".6"/><circle cx="16.8" cy="7.6" r=".6"/><circle cx="20" cy="2.2" r=".6"/>
+              </g>
+            </svg>
+            <span class="lang-full">Türkmençe</span><span class="lang-short">TM</span>
+          </button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Переключить тему" data-i18n-aria="theme.toggle">
+          <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+        </button>
+
+        <button type="button" class="icon-btn burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav" data-i18n-aria="nav.menu">
+          <i class="fa-solid fa-bars icon-open" aria-hidden="true"></i>
+          <i class="fa-solid fa-xmark icon-close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="symbols" data-count="16" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge reveal"><i class="fa-solid fa-star" aria-hidden="true"></i> <span data-i18n="hero.badge">Индивидуальный подход</span></span>
+          <h1 class="reveal" style="--d:.08s" data-i18n="hero.title">Учиться легко, интересно и увлекательно!</h1>
+          <p class="lead reveal" style="--d:.16s" data-i18n="hero.subtitle">Математика для школьников 1–6 классов и компьютерная грамотность для начинающих.</p>
+          <div class="hero-actions reveal" style="--d:.24s">
+            <a class="btn btn-warm btn-lg" href="#enroll">
+              <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+              <span data-i18n="hero.cta1">Записаться на занятия</span>
+            </a>
+            <a class="btn btn-outline btn-lg" href="#courses">
+              <i class="fa-solid fa-compass" aria-hidden="true"></i>
+              <span data-i18n="hero.cta2">Посмотреть направления</span>
+            </a>
+          </div>
+          <ul class="chips reveal" style="--d:.32s">
+            <li><i class="fa-solid fa-calculator" aria-hidden="true"></i> <span data-i18n="hero.chip1">Математика 1–6 классы</span></li>
+            <li><i class="fa-solid fa-laptop" aria-hidden="true"></i> <span data-i18n="hero.chip2">Компьютер с нуля</span></li>
+            <li><i class="fa-solid fa-comments" aria-hidden="true"></i> <span data-i18n="hero.chip3">Простым языком</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.2s">
+          <svg class="hero-art" viewBox="0 0 560 520" role="img" aria-label="Иллюстрация: ноутбук, книги, карандаш и математические знаки" data-i18n-aria="hero.art">
+            <defs>
+              <linearGradient id="gBlob" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffdcea"/><stop offset="1" stop-color="#c8f1f0"/>
+              </linearGradient>
+              <linearGradient id="gScreen" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#3b5bfd"/><stop offset="1" stop-color="#14c9c0"/>
+              </linearGradient>
+              <linearGradient id="gBookA" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#3b5bfd"/><stop offset="1" stop-color="#5b7bff"/>
+              </linearGradient>
+              <linearGradient id="gBookB" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ffb347"/>
+              </linearGradient>
+              <linearGradient id="gBookC" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#14c9c0"/><stop offset="1" stop-color="#4fe0d6"/>
+              </linearGradient>
+            </defs>
+
+            <!-- фон-«пятно» -->
+            <path d="M470 110C545 185 565 300 505 385C445 470 325 505 222 478C118 450 45 370 55 255C65 140 158 58 270 48C352 40 420 58 470 110Z" fill="url(#gBlob)"/>
+            <circle cx="470" cy="470" r="34" fill="#ffc933" opacity=".35"/>
+            <circle cx="40" cy="60" r="22" fill="#ff6fa5" opacity=".25"/>
+
+            <!-- тень -->
+            <ellipse cx="300" cy="482" rx="250" ry="16" fill="#1b2140" opacity=".1"/>
+
+            <!-- линейка -->
+            <g transform="translate(26 452) rotate(-6)">
+              <rect width="196" height="34" rx="7" fill="#ffc933"/>
+              <g stroke="#1b2140" stroke-width="2" opacity=".55">
+                <path d="M14 0v14M34 0v9M54 0v14M74 0v9M94 0v14M114 0v9M134 0v14M154 0v9M174 0v14"/>
+              </g>
+            </g>
+
+            <!-- стопка книг -->
+            <g>
+              <rect x="205" y="392" width="320" height="44" rx="10" fill="url(#gBookC)"/>
+              <rect x="205" y="404" width="320" height="6" fill="#fff" opacity=".45"/>
+              <rect x="228" y="352" width="282" height="40" rx="10" fill="url(#gBookB)"/>
+              <rect x="228" y="363" width="282" height="5" fill="#fff" opacity=".45"/>
+              <rect x="214" y="312" width="304" height="40" rx="10" fill="url(#gBookA)"/>
+              <rect x="214" y="323" width="304" height="5" fill="#fff" opacity=".45"/>
+            </g>
+
+            <!-- ноутбук -->
+            <g>
+              <rect x="250" y="118" width="250" height="172" rx="16" fill="#1f2a78"/>
+              <rect x="262" y="130" width="226" height="148" rx="9" fill="url(#gScreen)"/>
+              <!-- окно документа -->
+              <rect x="274" y="142" width="132" height="98" rx="8" fill="#fff" opacity=".96"/>
+              <rect x="274" y="142" width="132" height="18" rx="8" fill="#ffc933"/>
+              <circle cx="286" cy="151" r="3" fill="#fff"/><circle cx="297" cy="151" r="3" fill="#fff"/>
+              <g fill="#c9d3ff">
+                <rect x="286" y="170" width="106" height="7" rx="3.5"/>
+                <rect x="286" y="185" width="84" height="7" rx="3.5"/>
+                <rect x="286" y="200" width="98" height="7" rx="3.5"/>
+                <rect x="286" y="215" width="60" height="7" rx="3.5"/>
+              </g>
+              <!-- диаграмма -->
+              <rect x="416" y="204" width="14" height="36" rx="3" fill="#ffc933"/>
+              <rect x="436" y="184" width="14" height="56" rx="3" fill="#fff"/>
+              <rect x="456" y="160" width="14" height="80" rx="3" fill="#ff8a3d"/>
+              <rect x="274" y="250" width="132" height="20" rx="8" fill="#fff" opacity=".35"/>
+              <text x="290" y="265" font-size="13" font-weight="700" fill="#fff">2 + 3 = 5</text>
+              <!-- основание -->
+              <path d="M228 290H522L534 302Q534 312 524 312H226Q216 312 216 302Z" fill="#cdd6ff"/>
+              <rect x="344" y="290" width="62" height="7" rx="3.5" fill="#aab6f5"/>
+            </g>
+
+            <!-- карандаш -->
+            <g transform="translate(540 236) rotate(-6)">
+              <rect x="-14" y="-20" width="28" height="22" rx="7" fill="#ff6fa5"/>
+              <rect x="-14" y="0" width="28" height="9" fill="#b8c2e6"/>
+              <rect x="-14" y="9" width="28" height="170" fill="#ffc933"/>
+              <rect x="-14" y="9" width="9" height="170" fill="#ffb300"/>
+              <polygon points="-14,179 14,179 0,214" fill="#f6d2a3"/>
+              <polygon points="-5,200 5,200 0,214" fill="#1b2140"/>
+            </g>
+
+            <!-- записка -->
+            <g class="f2">
+              <g transform="translate(34 172) rotate(-7)">
+                <rect width="176" height="74" rx="14" fill="#fff"/>
+                <rect width="176" height="74" rx="14" fill="none" stroke="#ff6fa5" stroke-width="3" stroke-dasharray="6 6"/>
+                <text x="88" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#1b2140">7 × 8 = 56</text>
+              </g>
+            </g>
+
+            <!-- плавающие значки -->
+            <g class="f1">
+              <circle cx="104" cy="96" r="34" fill="#ffc933"/>
+              <text x="104" y="111" text-anchor="middle" font-size="44" font-weight="700" fill="#1b2140">+</text>
+            </g>
+            <g class="f3">
+              <circle cx="478" cy="62" r="30" fill="#ff8a3d"/>
+              <text x="478" y="76" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">π</text>
+            </g>
+            <g class="f2">
+              <circle cx="64" cy="350" r="30" fill="#ff6fa5"/>
+              <text x="64" y="364" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">×</text>
+            </g>
+            <g class="f3">
+              <circle cx="188" cy="300" r="22" fill="#14c9c0"/>
+              <text x="188" y="309" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">÷</text>
+            </g>
+            <g class="f1">
+              <circle cx="360" cy="62" r="24" fill="#3b5bfd"/>
+              <text x="360" y="71" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">√</text>
+            </g>
+
+            <!-- искорки -->
+            <g fill="#ffc933" class="spark">
+              <path d="M170 40l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+              <path d="M530 150l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+              <path d="M40 270l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="wave wave--surface" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,42C220,92 440,4 720,34C1000,64 1220,92 1440,30L1440,80L0,80Z"/></svg></div>
+    </section>
+
+    <!-- ===================== О ПРЕПОДАВАТЕЛЕ ===================== -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <figure class="teacher reveal" id="teacherPhoto">
+          <!-- Чтобы показать настоящее фото, укажите путь в js/script.js (CONFIG.teacherPhoto) -->
+          <div class="teacher-frame">
+            <div class="teacher-placeholder">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle cx="60" cy="46" r="22" fill="currentColor" opacity=".9"/>
+                <path d="M16 112c4-26 22-40 44-40s40 14 44 40z" fill="currentColor" opacity=".9"/>
+              </svg>
+              <figcaption data-i18n="about.photo">Место для фото преподавателя</figcaption>
+            </div>
+          </div>
+          <span class="teacher-deco d1" aria-hidden="true"><i class="fa-solid fa-pencil"></i></span>
+          <span class="teacher-deco d2" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>
+          <span class="teacher-deco d3" aria-hidden="true"><i class="fa-solid fa-lightbulb"></i></span>
+        </figure>
+
+        <div class="about-copy">
+          <span class="eyebrow reveal" data-i18n="about.eyebrow">Знакомство</span>
+          <h2 class="reveal" style="--d:.06s" data-i18n="about.title">О преподавателе</h2>
+          <p class="about-text reveal" style="--d:.12s" data-i18n="about.text">Здравствуйте! Я преподаватель, который помогает детям легко понимать математику, развивать логическое мышление и уверенно пользоваться современными компьютерами. Моя цель — сделать обучение интересным, понятным и эффективным для каждого ученика.</p>
+          <ul class="about-points reveal" style="--d:.18s">
+            <li><span class="dot dot-blue"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span><span data-i18n="about.p1">Математика 1–6 классов</span></li>
+            <li><span class="dot dot-orange"><i class="fa-solid fa-computer" aria-hidden="true"></i></span><span data-i18n="about.p2">Компьютерная грамотность</span></li>
+            <li><span class="dot dot-teal"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></span><span data-i18n="about.p3">Индивидуальный подход к каждому ученику</span></li>
+          </ul>
+          <!--
+            Здесь легко добавить в будущем: опыт работы, образование, дипломы, достижения.
+            Например, ещё один абзац <p> или блок с цифрами. Не забудьте добавить тексты в js/script.js (translations).
+          -->
+        </div>
+      </div>
+      <div class="wave wave--soft" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,30C240,84 480,0 760,36C1020,70 1240,90 1440,40L1440,80L0,80Z"/></svg></div>
+    </section>
+
+    <!-- ===================== НАПРАВЛЕНИЯ ===================== -->
+    <section class="section courses" id="courses">
+      <div class="symbols" data-count="10" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow" data-i18n="courses.eyebrow">Чему я учу</span>
+          <h2 data-i18n="courses.title">Направления обучения</h2>
+          <p data-i18n="courses.subtitle">Выберите подходящее направление — занятия подбираются под уровень и цели ученика.</p>
+        </header>
+
+        <div class="course-grid">
+          <!-- Математика -->
+          <article class="course-card course-math reveal">
+            <div class="course-top">
+              <span class="course-icon"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span>
+              <div>
+                <h3 data-i18n="math.title">Математика</h3>
+                <span class="course-tag" data-i18n="math.tag">Для учеников 1–6 классов</span>
+              </div>
+              <span class="course-deco" aria-hidden="true">+ − × ÷</span>
+            </div>
+            <ul class="course-list">
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="math.i1">Арифметика</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="math.i2">Таблица умножения</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="math.i3">Деление и умножение</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="math.i4">Дроби</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="math.i5">Геометрия</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="math.i6">Решение задач</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="math.i7">Подготовка к школьным проверочным работам</span></li>
+            </ul>
+            <a class="btn btn-blue course-btn" href="#enroll" data-direction="math">
+              <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+              <span data-i18n="math.cta">Записаться на математику</span>
+            </a>
+          </article>
+
+          <!-- Компьютерная грамотность -->
+          <article class="course-card course-comp reveal" style="--d:.1s">
+            <div class="course-top">
+              <span class="course-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+              <div>
+                <h3 data-i18n="comp.title">Компьютерная грамотность</h3>
+                <span class="course-tag" data-i18n="comp.tag">Для начинающих</span>
+              </div>
+              <span class="course-deco" aria-hidden="true">W X P</span>
+            </div>
+            <ul class="course-list">
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="comp.i1">Основы работы с компьютером</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="comp.i2">Windows</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="comp.i3">Microsoft Word</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="comp.i4">Microsoft Excel</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="comp.i5">Microsoft PowerPoint</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="comp.i6">Интернет и безопасность</span></li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span data-i18n="comp.i7">Практические компьютерные навыки</span></li>
+            </ul>
+            <a class="btn btn-warm course-btn" href="#enroll" data-direction="computer">
+              <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+              <span data-i18n="comp.cta">Записаться на компьютер</span>
+            </a>
+          </article>
+        </div>
+
+        <!-- Математическая разминка -->
+        <div class="game reveal" id="game">
+          <div class="game-copy">
+            <span class="eyebrow" data-i18n="game.eyebrow">Попробуйте сами</span>
+            <h3 data-i18n="game.title">Математическая разминка</h3>
+            <p data-i18n="game.text">Решите пример — это быстро и весело!</p>
+            <p class="game-streak"><i class="fa-solid fa-fire" aria-hidden="true"></i> <span data-i18n="game.streak">Верных ответов подряд:</span> <strong id="gameStreak">0</strong></p>
+          </div>
+          <div class="game-play">
+            <div class="chalkboard" aria-live="polite"><span id="gameQuestion">7 × 8 = ?</span></div>
+            <form class="game-form" id="gameForm" novalidate>
+              <input type="number" inputmode="numeric" id="gameAnswer" placeholder="Ваш ответ" aria-label="Ваш ответ" data-i18n-placeholder="game.ph" data-i18n-aria="game.ph" autocomplete="off">
+              <button type="submit" class="btn btn-blue"><i class="fa-solid fa-check" aria-hidden="true"></i> <span data-i18n="game.check">Проверить</span></button>
+              <button type="button" class="btn btn-outline" id="gameNext"><i class="fa-solid fa-rotate" aria-hidden="true"></i> <span data-i18n="game.next">Другой пример</span></button>
+            </form>
+            <p class="game-feedback" id="gameFeedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+      <div class="wave wave--surface" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,50C200,0 460,90 720,44C980,0 1220,84 1440,36L1440,80L0,80Z"/></svg></div>
+    </section>
+
+    <!-- ===================== ПРЕИМУЩЕСТВА ===================== -->
+    <section class="section why" id="why">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow" data-i18n="why.eyebrow">Преимущества</span>
+          <h2 data-i18n="why.title">Почему выбирают мои занятия?</h2>
+          <p data-i18n="why.subtitle">Всё для того, чтобы учиться было спокойно и интересно.</p>
+        </header>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <span class="why-icon c-blue"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></span>
+            <h3 data-i18n="why.c1.t">Простое и понятное объяснение</h3>
+            <p data-i18n="why.c1.d">Сложные темы раскладываются на небольшие понятные шаги.</p>
+          </article>
+          <article class="why-card reveal" style="--d:.08s">
+            <span class="why-icon c-orange"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></span>
+            <h3 data-i18n="why.c2.t">Индивидуальный подход</h3>
+            <p data-i18n="why.c2.d">Темп и задания подбираются под конкретного ученика.</p>
+          </article>
+          <article class="why-card reveal" style="--d:.16s">
+            <span class="why-icon c-teal"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></span>
+            <h3 data-i18n="why.c3.t">Практические задания</h3>
+            <p data-i18n="why.c3.d">Каждая тема закрепляется примерами и упражнениями.</p>
+          </article>
+          <article class="why-card reveal">
+            <span class="why-icon c-pink"><i class="fa-solid fa-face-smile" aria-hidden="true"></i></span>
+            <h3 data-i18n="why.c4.t">Дружелюбная атмосфера</h3>
+            <p data-i18n="why.c4.d">Можно задавать вопросы и ошибаться — так и учатся.</p>
+          </article>
+          <article class="why-card reveal" style="--d:.08s">
+            <span class="why-icon c-yellow"><i class="fa-solid fa-stairs" aria-hidden="true"></i></span>
+            <h3 data-i18n="why.c5.t">От простого к сложному</h3>
+            <p data-i18n="why.c5.d">Обучение идёт постепенно, без спешки и перегрузки.</p>
+          </article>
+          <article class="why-card reveal" style="--d:.16s">
+            <span class="why-icon c-indigo"><i class="fa-solid fa-rocket" aria-hidden="true"></i></span>
+            <h3 data-i18n="why.c6.t">Самостоятельность и уверенность</h3>
+            <p data-i18n="why.c6.d">Ученик учится думать сам и не бояться новых задач.</p>
+          </article>
+        </div>
+        <!-- Здесь можно добавить отзывы или цены, когда они появятся (отдельным блоком после .why-grid). -->
+      </div>
+      <div class="wave wave--soft" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,36C260,90 500,2 760,38C1020,74 1240,86 1440,34L1440,80L0,80Z"/></svg></div>
+    </section>
+
+    <!-- ===================== КАК ПРОХОДЯТ ЗАНЯТИЯ ===================== -->
+    <section class="section steps" id="steps">
+      <div class="symbols" data-count="8" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow" data-i18n="steps.eyebrow">4 простых шага</span>
+          <h2 data-i18n="steps.title">Как проходят занятия?</h2>
+        </header>
+
+        <ol class="steps-grid">
+          <li class="step reveal">
+            <span class="step-num">1</span>
+            <span class="step-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></span>
+            <h3 data-i18n="steps.s1.t">Знакомство с учеником</h3>
+            <p data-i18n="steps.s1.d">Обсуждаем цели, интересы и пожелания.</p>
+          </li>
+          <li class="step reveal" style="--d:.1s">
+            <span class="step-num">2</span>
+            <span class="step-icon"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
+            <h3 data-i18n="steps.s2.t">Определение уровня знаний</h3>
+            <p data-i18n="steps.s2.d">Выясняем, что уже получается, а над чем стоит поработать.</p>
+          </li>
+          <li class="step reveal" style="--d:.2s">
+            <span class="step-num">3</span>
+            <span class="step-icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></span>
+            <h3 data-i18n="steps.s3.t">Индивидуальная программа обучения</h3>
+            <p data-i18n="steps.s3.d">Составляем план занятий под конкретного ученика.</p>
+          </li>
+          <li class="step reveal" style="--d:.3s">
+            <span class="step-num">4</span>
+            <span class="step-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+            <h3 data-i18n="steps.s4.t">Практика и постепенное развитие</h3>
+            <p data-i18n="steps.s4.d">Закрепляем знания на практике и двигаемся шаг за шагом.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="wave wave--enroll" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,44C240,0 480,88 740,42C1000,0 1240,80 1440,38L1440,80L0,80Z"/></svg></div>
+    </section>
+
+    <!-- ===================== ЗАПИСЬ ===================== -->
+    <section class="section enroll" id="enroll">
+      <div class="symbols symbols--light" data-count="14" aria-hidden="true"></div>
+      <div class="container enroll-grid">
+        <div class="enroll-copy reveal">
+          <span class="eyebrow eyebrow--light" data-i18n="enroll.eyebrow">Первый шаг</span>
+          <h2 data-i18n="enroll.title">Записаться на занятия</h2>
+          <p data-i18n="enroll.text">Заполните форму — откроется WhatsApp с готовым сообщением. Преподаватель ответит и согласует детали.</p>
+          <div class="enroll-note">
+            <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+            <span data-i18n="enroll.note">Данные не отправляются на сервер: сообщение создаётся прямо в вашем браузере и открывается в WhatsApp.</span>
+          </div>
+          <div class="enroll-big" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></div>
+        </div>
+
+        <form class="form-card reveal" id="enrollForm" style="--d:.1s" novalidate>
+          <div class="field" data-field="name">
+            <label for="f-name" data-i18n="form.name">Имя родителя или ученика</label>
+            <div class="control">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              <input type="text" id="f-name" name="name" autocomplete="name" maxlength="80" placeholder="Например, Айгуль" data-i18n-placeholder="form.name.ph" required aria-describedby="err-name">
+            </div>
+            <p class="field-error" id="err-name"></p>
+          </div>
+
+          <div class="field" data-field="phone">
+            <label for="f-phone" data-i18n="form.phone">Номер телефона</label>
+            <div class="control">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <input type="tel" id="f-phone" name="phone" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="+993 6X XXXXXX" required aria-describedby="err-phone">
+            </div>
+            <p class="field-error" id="err-phone"></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field" data-field="direction">
+              <label for="f-direction" data-i18n="form.direction">Направление</label>
+              <div class="control">
+                <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                <select id="f-direction" name="direction" required aria-describedby="err-direction">
+                  <option value="" data-i18n="form.direction.ph">Выберите направление</option>
+                  <option value="math" data-i18n="form.math">Математика</option>
+                  <option value="computer" data-i18n="form.comp">Компьютерная грамотность</option>
+                </select>
+              </div>
+              <p class="field-error" id="err-direction"></p>
+            </div>
+
+            <div class="field" data-field="grade">
+              <label for="f-grade" data-i18n="form.grade">Класс ученика</label>
+              <div class="control">
+                <i class="fa-solid fa-school" aria-hidden="true"></i>
+                <select id="f-grade" name="grade" required aria-describedby="err-grade">
+                  <option value="" data-i18n="form.grade.ph">Выберите класс</option>
+                  <option value="1" data-i18n="form.grade.1">1 класс</option>
+                  <option value="2" data-i18n="form.grade.2">2 класс</option>
+                  <option value="3" data-i18n="form.grade.3">3 класс</option>
+                  <option value="4" data-i18n="form.grade.4">4 класс</option>
+                  <option value="5" data-i18n="form.grade.5">5 класс</option>
+                  <option value="6" data-i18n="form.grade.6">6 класс</option>
+                  <option value="na" data-i18n="form.grade.na">Не применимо</option>
+                </select>
+              </div>
+              <p class="field-error" id="err-grade"></p>
+            </div>
+          </div>
+
+          <div class="field" data-field="message">
+            <label for="f-message" data-i18n="form.message">Сообщение</label>
+            <div class="control control--area">
+              <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+              <textarea id="f-message" name="message" rows="4" maxlength="500" placeholder="Расскажите, чему хотите научиться и когда удобно заниматься" data-i18n-placeholder="form.message.ph" aria-describedby="err-message"></textarea>
+            </div>
+            <p class="field-error" id="err-message"></p>
+          </div>
+
+          <button type="submit" class="btn btn-wa btn-lg btn-block">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            <span data-i18n="form.submit">Отправить заявку</span>
+          </button>
+        </form>
+      </div>
+      <div class="wave wave--surface" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40C220,88 460,6 740,40C1000,72 1220,90 1440,34L1440,80L0,80Z"/></svg></div>
+    </section>
+
+    <!-- ===================== КОНТАКТЫ ===================== -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow" data-i18n="contacts.eyebrow">Давайте общаться</span>
+          <h2 data-i18n="contacts.title">Контакты</h2>
+          <p data-i18n="contacts.text">Позвоните или напишите — отвечу на вопросы и подберу удобное время.</p>
+        </header>
+
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <div class="contact-row">
+              <span class="ci ci-phone"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+              <div>
+                <span class="label" data-i18n="contacts.phone">Телефон</span>
+                <a class="value" href="tel:+99362259553">+99362259553</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="ci ci-mail"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+              <div>
+                <span class="label" data-i18n="contacts.email">Email</span>
+                <a class="value" href="mailto:aysoltanmyradowa@gmail.com">aysoltanmyradowa@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-blue btn-lg" href="tel:+99362259553">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <span data-i18n="contacts.call">Позвонить</span>
+            </a>
+            <a class="btn btn-wa btn-lg" href="https://wa.me/99362259553" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              <span data-i18n="contacts.wa">Написать в WhatsApp</span>
+            </a>
+            <a class="btn btn-warm btn-lg" href="mailto:aysoltanmyradowa@gmail.com">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <span data-i18n="contacts.mail">Написать на Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="wave wave--footer" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,48C240,0 500,84 760,40C1020,0 1240,76 1440,34L1440,80L0,80Z"/></svg></div>
+    </section>
+  </main>
+
+  <!-- ===================== ПОДВАЛ ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo logo--light" href="#home" aria-label="Главная">
+          <span class="logo-mark"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+          <span class="logo-text" data-i18n="brand">Учимся легко</span>
+        </a>
+        <p data-i18n="footer.text">Математика для школьников 1–6 классов и компьютерная грамотность для начинающих.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Меню в подвале" data-i18n-aria="footer.nav">
+        <a href="#about" data-i18n="nav.about">О преподавателе</a>
+        <a href="#courses" data-i18n="nav.courses">Направления обучения</a>
+        <a href="#enroll" data-i18n="nav.enroll">Записаться на занятия</a>
+        <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="tel:+99362259553"><i class="fa-solid fa-phone" aria-hidden="true"></i> +99362259553</a>
+        <a href="mailto:aysoltanmyradowa@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> aysoltanmyradowa@gmail.com</a>
+      </div>
+    </div>
+    <p class="copyright container">© <span id="year">2026</span> · <span data-i18n="footer.rights">Все права защищены.</span></p>
+  </footer>
+
+  <!-- Плавающие кнопки -->
+  <a class="fab fab-wa" href="https://wa.me/99362259553" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" data-i18n-aria="fab.wa">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+  <button type="button" class="fab fab-top" id="toTop" aria-label="Наверх" data-i18n-aria="top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
